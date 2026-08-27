@@ -39,5 +39,5 @@ vi skal gå gjennom hvordan vi kan få installasjons filen, hvordan installere p
 
 8. Trykk på "Finish"
 
-## Brukk
+## Bruk
 Jeg ble lat og jeg vet ikke hvordan man bruker filezilla
